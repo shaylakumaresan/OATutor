@@ -38,6 +38,7 @@ import GlobalErrorBoundary from "./components/GlobalErrorBoundary";
 import { IS_STAGING_OR_DEVELOPMENT } from "./util/getBuildType";
 import TabFocusTrackerWrapper from "./components/TabFocusTrackerWrapper";
 import ViewAllProblems from "./components/problem-layout/ViewAllProblems";
+import CompletionPage from "./components/CompletionPage";
 
 // ### BEGIN CUSTOMIZABLE IMPORTS ###
 import config from "./config/firebaseConfig.js";
@@ -369,6 +370,12 @@ class App extends React.Component {
                                             />
                                         )}
                                     />
+                                    <Route
+                                        exact
+                                        path="/completion-page"
+                                        component={CompletionPage}
+                                    />
+                            
                                     <Route
                                         path="/debug/:problemID"
                                         render={(props) => (
